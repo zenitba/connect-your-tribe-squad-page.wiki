@@ -89,6 +89,12 @@ Met een link heb ik verzenden naar de andere squads
                     <span>Squad B</span
 ```
 
+**Met een a href verwijs ik naar de member hun repo/visietekaart**
+
+```node
+<a href="<%= member.website %>"><i class="fa fa-play-circle"></i></a>
+
+```
 **Mappenstructuur**
 
 Ik ben de bouwfase begonnen met het maken van een goede mappenstructuur. Hierbij was het van belang dat de folders goed ingedeeld zijn, zoals de public folder met de assets, styling en scripts.
