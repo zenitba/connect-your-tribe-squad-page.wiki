@@ -82,7 +82,12 @@ ik heb de members avatar toegevoegd doormiddel van`  <% if (member.avatar) { %> 
                 <% } %>
 ```
 
-
+```node
+Met een link heb ik verzenden naar de andere squads
+  <a href="/?squad=squad-b-2022">
+                    <span class="fa fas fa-heart"></span>
+                    <span>Squad B</span
+```
 
 **Mappenstructuur**
 
